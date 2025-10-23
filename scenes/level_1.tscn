@@ -1,0 +1,37 @@
+[gd_scene load_steps=7 format=4 uid="uid://b1mc1ch48wjsf"]
+
+[ext_resource type="Script" uid="uid://c73yvewb1w5ht" path="res://scripts/level_1.gd" id="1_014kd"]
+[ext_resource type="TileSet" uid="uid://d2phw8ub1u2l3" path="res://resources/tileset.tres" id="2_5xbjy"]
+[ext_resource type="PackedScene" uid="uid://dc55y81e21j2f" path="res://zfor_presentation/keys.tscn" id="3_rus8k"]
+[ext_resource type="PackedScene" uid="uid://cakhchnjibinp" path="res://scenes/obstacle.tscn" id="4_5xbjy"]
+[ext_resource type="PackedScene" uid="uid://cdv4rqsjxxx34" path="res://scenes/coin.tscn" id="5_4nkto"]
+[ext_resource type="PackedScene" uid="uid://b4suesvcbdo7f" path="res://scenes/death_count.tscn" id="6_fcfvj"]
+
+[node name="Level1" type="Node2D"]
+script = ExtResource("1_014kd")
+spawn_point = Vector2(128, 448)
+
+[node name="TileMapLayer" type="TileMapLayer" parent="."]
+tile_map_data = PackedByteArray("AAAAAAgAAQAAAAAAAAABAAgAAQAAAAAAAAACAAgAAQAAAAAAAAADAAgAAQAAAAAAAAAEAAgAAQAAAAAAAAAFAAgAAQAAAAAAAAAAAAkAAQAAAAAAAAABAAkAAQAAAAAAAAACAAkAAQAAAAAAAAADAAkAAQAAAAAAAAAEAAkAAQAAAAAAAAAFAAkAAQAAAAAAAAAGAAgAAQAAAAAAAAAGAAkAAQAAAAAAAAAHAAcAAQAAAAAAAAAHAAgAAQAAAAAAAAAHAAkAAQAAAAAAAAAJAAYAAQAAAAAAAAAJAAcAAQAAAAAAAAAJAAgAAQAAAAAAAAAJAAkAAQAAAAAAAAAIAAkAAQAAAAAAAAAIAAgAAQAAAAAAAAAMAAcAAQAAAAAAAAANAAcAAQAAAAAAAAAOAAcAAQAAAAAAAAA=")
+tile_set = ExtResource("2_5xbjy")
+
+[node name="Obstacle" parent="." instance=ExtResource("4_5xbjy")]
+position = Vector2(544, 488)
+
+[node name="Coin" parent="." instance=ExtResource("5_4nkto")]
+visible = false
+position = Vector2(864, 408)
+
+[node name="Marker2D" type="Marker2D" parent="."]
+position = Vector2(128, 448)
+
+[node name="keys" parent="." instance=ExtResource("3_rus8k")]
+position = Vector2(984, 576)
+scale = Vector2(0.5, 0.5)
+
+[node name="DeathCount" parent="." instance=ExtResource("6_fcfvj")]
+visible = false
+offset_left = 16.0
+offset_top = 16.0
+offset_right = 79.0
+offset_bottom = 39.0

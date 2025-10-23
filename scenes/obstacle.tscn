@@ -1,0 +1,15 @@
+[gd_scene load_steps=3 format=3 uid="uid://cakhchnjibinp"]
+
+[ext_resource type="Texture2D" uid="uid://dhw8niniargub" path="res://assets/Obstacle.svg" id="1_7ukg5"]
+[ext_resource type="Script" uid="uid://cyrbnet7nnqmi" path="res://scripts/obstacle.gd" id="1_drdry"]
+
+[node name="Obstacle" type="Area2D"]
+script = ExtResource("1_drdry")
+
+[node name="Sprite2D" type="Sprite2D" parent="."]
+texture = ExtResource("1_7ukg5")
+
+[node name="CollisionPolygon2D" type="CollisionPolygon2D" parent="."]
+polygon = PackedVector2Array(0, -24, -28, 24, 28, 24)
+
+[connection signal="body_entered" from="." to="." method="_on_body_entered"]

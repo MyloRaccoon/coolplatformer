@@ -1,0 +1,9 @@
+[gd_scene load_steps=2 format=3 uid="uid://b4suesvcbdo7f"]
+
+[ext_resource type="Script" uid="uid://b1sdop6c4lr3b" path="res://scripts/death_count.gd" id="1_xbo0e"]
+
+[node name="DeathCount" type="Label"]
+offset_right = 40.0
+offset_bottom = 23.0
+text = "death: 0"
+script = ExtResource("1_xbo0e")

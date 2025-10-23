@@ -1,0 +1,20 @@
+[gd_scene load_steps=4 format=3 uid="uid://bx8ld4o7bovfg"]
+
+[ext_resource type="Texture2D" uid="uid://tccomyd835c1" path="res://zfor_presentation/KEY.svg" id="1_wkf56"]
+[ext_resource type="Script" uid="uid://c76pb4d4rhqpf" path="res://zfor_presentation/key.gd" id="2_pyg3s"]
+[ext_resource type="LabelSettings" uid="uid://ghigdrqwoy7v" path="res://zfor_presentation/font.tres" id="3_rkm8r"]
+
+[node name="Key" type="Sprite2D"]
+modulate = Color(1, 1, 1, 0.53333336)
+texture = ExtResource("1_wkf56")
+script = ExtResource("2_pyg3s")
+
+[node name="Label" type="Label" parent="."]
+offset_left = -88.0
+offset_top = -88.0
+offset_right = 88.0
+offset_bottom = 88.0
+text = "➜"
+label_settings = ExtResource("3_rkm8r")
+horizontal_alignment = 1
+vertical_alignment = 1

@@ -1,0 +1,28 @@
+[gd_scene load_steps=3 format=3 uid="uid://bpxkxl8b26hlc"]
+
+[ext_resource type="Script" uid="uid://bhk0ij83qo34j" path="res://scripts/end.gd" id="1_mwn6m"]
+
+[sub_resource type="LabelSettings" id="LabelSettings_xdx16"]
+font_size = 50
+
+[node name="End" type="CanvasLayer"]
+script = ExtResource("1_mwn6m")
+
+[node name="congratulation" type="Label" parent="."]
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+text = "conglatulation 👍"
+label_settings = SubResource("LabelSettings_xdx16")
+horizontal_alignment = 1
+vertical_alignment = 1
+
+[node name="death_count" type="Label" parent="."]
+offset_top = 512.0
+offset_right = 1152.0
+offset_bottom = 535.0
+text = "You're dead 0 times"
+horizontal_alignment = 1
+vertical_alignment = 1

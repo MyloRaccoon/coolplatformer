@@ -1,0 +1,15 @@
+[gd_scene load_steps=2 format=3 uid="uid://dc55y81e21j2f"]
+
+[ext_resource type="PackedScene" uid="uid://bx8ld4o7bovfg" path="res://zfor_presentation/key.tscn" id="1_wh8yu"]
+
+[node name="keys" type="Node2D"]
+
+[node name="Keyup" parent="." instance=ExtResource("1_wh8yu")]
+
+[node name="Keyleft" parent="." instance=ExtResource("1_wh8yu")]
+position = Vector2(-200, 0)
+dir = 3
+
+[node name="Keyright" parent="." instance=ExtResource("1_wh8yu")]
+position = Vector2(200, 0)
+dir = 1
